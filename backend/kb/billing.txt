@@ -1,0 +1,44 @@
+Billing and Payment Issues
+
+Overview
+Billing issues involve problems related to payments, subscriptions, invoices, or unexpected charges. Customers often contact support when they notice unfamiliar charges on their account, experience payment failures, or need clarification about billing cycles.
+
+Understanding the billing structure of the platform is important for resolving these issues efficiently.
+
+Common Billing Problems
+Typical billing problems include duplicate charges, incorrect invoice amounts, subscription renewal confusion, or payment method failures. Customers may also report that their payment was successful but their account has not been activated.
+
+These situations require checking the payment history and confirming the transaction status within the billing system.
+
+Duplicate Charges
+Duplicate charges can occur if a payment request is accidentally submitted multiple times or if the customer attempts payment again before the first transaction completes.
+
+When duplicate charges occur, the system should verify whether both transactions were successfully processed. If so, the additional payment should usually be refunded.
+
+Payment Method Failures
+Customers may encounter payment failures due to expired credit cards, insufficient funds, incorrect billing information, or bank security restrictions.
+
+In such cases, customers should be encouraged to verify their payment details and attempt the transaction again with updated information.
+
+Subscription Billing
+Subscription services often renew automatically based on a predefined billing cycle. Customers may contact support if they were unaware of an upcoming renewal or if they expected the subscription to end automatically.
+
+Support responses should explain how subscription billing works and provide instructions on managing or canceling subscriptions if necessary.
+
+Invoice Requests
+Customers sometimes request invoices for completed transactions, particularly for expense tracking or reimbursement purposes. The billing system should provide access to invoices through the customer account portal whenever possible.
+
+If an invoice cannot be generated automatically, the request may need to be escalated to the billing department.
+
+Refund Requests
+Refunds related to billing disputes may occur when customers are charged incorrectly, charged multiple times, or billed for services they did not intend to purchase.
+
+Before issuing a refund, support should confirm that the claim is valid and that the payment has actually been processed.
+
+Security and Fraud Concerns
+Occasionally customers report unauthorized charges on their account. In such cases, support should prioritize account security and guide the customer through verifying their identity and securing their account credentials.
+
+If fraud is suspected, the issue should be escalated immediately.
+
+When to Escalate
+Billing issues should be escalated if the system cannot verify a transaction, if payment records appear inconsistent, or if financial discrepancies require investigation by the finance team.

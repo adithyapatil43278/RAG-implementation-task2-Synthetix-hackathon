@@ -1,0 +1,42 @@
+Account Management and Suspension
+
+Overview
+Customers may contact support regarding account access, profile updates, or account suspension. Account management requests typically involve verifying identity, restoring access, updating personal information, or resolving security-related issues. Support agents should ensure that all account changes follow the platform’s security policies to protect user data.
+
+Common Account Issues
+Customers often contact support for problems such as locked accounts, suspicious activity alerts, inability to update profile information, or accidental account deletion requests. Some users may also request assistance with merging duplicate accounts or recovering accounts that were created with incorrect email addresses.
+
+Identity Verification
+Before performing any sensitive account action, the support system should verify the identity of the customer. Identity verification may include confirming the registered email address, requesting additional verification details, or sending a verification link to the customer’s email.
+
+If identity cannot be verified, the request should not proceed. Instead, the customer should be instructed to follow the official account recovery procedure.
+
+Account Suspension
+Accounts may be suspended automatically if the system detects unusual behavior, policy violations, or repeated failed login attempts. Suspensions are designed to protect both the user and the platform from potential misuse or security breaches.
+
+When a customer reports a suspension, support should first determine the cause. Suspensions may occur due to suspicious login activity, violation of platform policies, payment disputes, or automated security triggers.
+
+If the suspension was caused by security concerns, the customer should be guided through verification steps before restoring access.
+
+Profile Updates
+Customers frequently request assistance updating personal information such as name, phone number, or contact details. Most profile updates should be completed directly through the user account settings.
+
+If a customer cannot update their information, support should guide them through the appropriate steps or escalate the issue if the system is not functioning correctly.
+
+Duplicate Accounts
+Sometimes users create multiple accounts unintentionally, often due to forgetting login credentials or using different email addresses. Duplicate accounts can cause confusion and may lead to billing or subscription issues.
+
+Support agents should verify ownership of both accounts before suggesting a merge or recommending which account should remain active.
+
+Account Deletion Requests
+Customers occasionally request permanent account deletion. Deleting an account usually removes access to services and may also delete stored data depending on platform policies.
+
+Before processing such requests, support should inform the customer about the consequences of deletion, including the potential loss of data, subscriptions, or purchase history.
+
+Security Recommendations
+Customers experiencing account issues should also be advised to update their passwords regularly and enable additional security features when available. Security features may include two-factor authentication, account recovery options, and notification alerts for unusual activity.
+
+When to Escalate
+Some account-related issues require escalation to specialized support teams. Escalation may be necessary if an account was suspended incorrectly, if identity verification fails despite valid evidence, or if the account system itself is malfunctioning.
+
+Providing clear documentation of the issue and the steps already taken can help accelerate resolution.

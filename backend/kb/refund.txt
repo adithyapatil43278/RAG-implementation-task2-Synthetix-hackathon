@@ -1,0 +1,37 @@
+Refund Requests and Processing
+
+Overview
+Refund requests occur when customers wish to return a product or cancel a purchase and receive their payment back. Refund policies vary depending on the type of product or service and the platform’s terms of service.
+
+Customers usually expect refunds to be processed within a reasonable timeframe once eligibility has been confirmed.
+
+Refund Eligibility
+Refund eligibility typically depends on factors such as purchase date, product condition, and platform policies. Many services allow refunds within a specified time window, such as 30 days after purchase.
+
+If a request falls outside the eligibility window, the customer should be informed of the policy and any possible alternatives.
+
+Processing Refunds
+Once a refund is approved, the payment is usually returned through the original payment method. Processing times vary depending on the payment provider, but most refunds appear within several business days.
+
+Customers should be informed that delays can occur depending on bank processing times.
+
+Refund Delays
+Customers often report that refunds have not appeared immediately after approval. This is usually because banks and payment providers require additional time to complete the transaction.
+
+Support responses should clarify the typical processing timeframe and reassure customers that the refund is in progress.
+
+Partial Refunds
+In some situations, only a portion of the payment may be refunded. This can happen if part of the service has already been used or if certain fees are non-refundable.
+
+Customers should receive a clear explanation of how the refund amount was calculated.
+
+Canceled Orders
+When orders are canceled before shipping or fulfillment, customers generally receive a full refund automatically. However, delays may still occur depending on the payment system.
+
+Customers should be informed about expected processing timelines.
+
+Refund Verification
+Before initiating a refund, support should verify the purchase record, payment method, and refund eligibility. Ensuring that the transaction exists and was processed correctly prevents errors or duplicate refunds.
+
+When to Escalate
+Refund issues should be escalated if the payment cannot be located in the billing system, if the refund process fails, or if customers report financial discrepancies after the refund has been issued.

@@ -1,0 +1,39 @@
+Order Delivery and Shipping Issues
+
+Overview
+Delivery issues arise when customers experience delays, missing packages, incorrect deliveries, or problems with shipping updates. Customers typically expect timely and reliable delivery after placing an order.
+
+Support systems should provide accurate information regarding shipping status and estimated delivery times.
+
+Checking Delivery Status
+When a customer reports that their order has not arrived, the first step is to check the shipment tracking information. Tracking details often show whether the package is still in transit, delayed, or already delivered.
+
+If the tracking system indicates that the package is still moving through the delivery network, customers should be informed of the updated estimated delivery date.
+
+Delayed Shipments
+Delivery delays can occur due to weather conditions, shipping carrier disruptions, high order volume, or customs processing for international shipments.
+
+In such cases, the best response is to inform the customer about the delay and provide the most recent estimated delivery timeframe.
+
+Lost Packages
+Sometimes packages are lost during shipping. If tracking shows no movement for an extended period or the carrier confirms the package cannot be located, the order may be classified as lost.
+
+When a package is confirmed lost, customers should typically be offered either a replacement shipment or a refund.
+
+Incorrect Deliveries
+Customers may receive the wrong item or an incomplete order. When this occurs, support should verify the original order details and determine whether the issue resulted from warehouse errors or shipping mistakes.
+
+Customers should be offered solutions such as replacements, corrections, or refunds depending on the situation.
+
+Address Issues
+Incorrect or incomplete shipping addresses can cause delivery failures. If an address error is detected before shipment, the address may be corrected.
+
+If the order has already shipped, customers may need to contact the shipping carrier to update delivery instructions.
+
+Delivery Confirmations
+Sometimes customers report that their package was marked as delivered but they cannot locate it. In such cases, customers should be advised to check nearby areas, neighbors, or building reception desks.
+
+If the package still cannot be found, the issue should be investigated with the shipping carrier.
+
+When to Escalate
+Delivery issues should be escalated if the tracking system provides conflicting information, if a shipment remains stuck for an extended period, or if the carrier confirms the package cannot be located.
